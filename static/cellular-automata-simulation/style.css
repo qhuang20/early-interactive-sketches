@@ -1,0 +1,48 @@
+.cellular-automata-simulation {
+  margin: 0 auto;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000000;
+  font-family: Arial, sans-serif;
+}
+
+.cellular-automata-simulation .cellular-automata-simulation-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  width: 100%; /* Takes up the full width of .p5-app */
+  height: 100%; /* Takes up the full height of .p5-app */
+}
+
+.box {
+  border: 1px solid #000;
+  padding: 20px;
+  background: #fff;
+}
+
+.controls, .resolution, .rules {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+
+.controls button:last-child {
+  margin-right: 0;
+}
+
+.resolution label, .rules label {
+  margin-right: 10px;
+}
+
+.controls button, .resolution select, .rules select, .rules input {
+  margin-right: 10px;  
+}
+
+#canvas {
+  width: 400px;
+  height: 400px;
+}
+
