@@ -3,7 +3,7 @@ let cols;
 let rows;
 
 let isPlaying = false;
-let resolution = 10;
+let resolution = 5;
 rule = 'B3/S23';
 let rulePreset = 'conway';
 
